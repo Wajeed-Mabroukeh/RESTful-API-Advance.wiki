@@ -50,6 +50,7 @@ The API provides the following endpoints:
   - `PUT /api/job-listings/{id}`: Updates an existing job listing.
   - `DELETE /api/job-listings/{id}`: Deletes a job listing.
   - `GET /api/job-listings/search`: Search job listings.
+  - `GET /api/job-listings/EUR`: Retrieves all job listings with salary range in EUR (through the integrated external API).
 
 - Job Application Endpoints:
   - `GET /api/job-applications`: Retrieves all job applications.
